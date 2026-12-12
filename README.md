@@ -1,10 +1,52 @@
 <h1 align="center">WAMiDiX</h1>
-<p align="center"><b>Governed · Secure · Shipped</b><br>AI-augmented builder of digital products for government and semi-government needs</p>
+<p align="center"><b>Governed · Secure · Shipped</b><br>Enterprise solutions architect · AI-augmented developer<br>Digital products for government and semi-government needs, from idea to production</p>
 <p align="center"><a href="https://wamidix.com">wamidix.com</a> · <a href="HOW-I-BUILD.md">Method</a> · <a href="SECURITY-PROGRAM.md">Security</a> · <a href="PROTECTED.md">Patents</a></p>
 
----
+<div dir="rtl">
 
-Each case below: **problem → what was built → the code that proves it.** Excerpts are read-only, secret-free, and taken from private repositories.
+**مهندس حلول مؤسسية · مطوّر معزَّز بالذكاء الاصطناعي.** منتجات رقمية من الفكرة إلى الإنتاج، بحوكمة وأمن مدمجين. أحدد المشكلة والقواعد والاختبارات، ووكلاء البرمجة يكتبون الكود، وأنا أراجع وأختبر وأنشر.
+
+</div>
+
+> Code here is **read-only excerpts** from private repositories. No secrets. Patent-pending systems are described without code.
+
+**9** governed AI agents · **27**-step security checklist · **7** patent applications · **5** registered works · **4** live products
+
+## Capability map
+
+```mermaid
+flowchart LR
+  M((Method<br>rules · tests · agents)) --> G[Governance]
+  M --> S[Security]
+  M --> O[Offline-first]
+  M --> A[AI operations]
+  G --> FP[FlexiPact]
+  G --> DG[Data governance]
+  S --> MK[Mohkam]
+  S --> ED[eDeels]
+  S --> MQ[Maqdour]
+  O --> JM[Joumou]
+  O --> DH[Dhahina]
+  A --> HD[HADHiQ]
+  A --> DH
+```
+
+## Projects
+
+| Project | What it does | Governance | Security | Offline | AI ops | Excerpt | Live |
+|---|---|:-:|:-:|:-:|:-:|---|---|
+| Data-quality governance | Triages incoming records into audit paths and logs every step | ● | ● | | | [integrity.ts](projects/data-governance/integrity.ts) | |
+| FlexiPact | Measures real workload across office, field and hybrid work | ● | ● | | | [audit-hash.ts](projects/flexipact/audit-hash.ts) | |
+| HADHiQ | Adaptive learning tied to the approved curriculum | ● | | | ● | [ai-costs.server.ts](projects/hadhiq/ai-costs.server.ts) | |
+| Mohkam | Construction & finishing estimator | | ● | ● | | [passkey-accounts.js](projects/mohkam/passkey-accounts.js) | [muhkam.wamidix.com](https://muhkam.wamidix.com) |
+| Joumou | Real-estate office operations | | ● | ● | | [build.py](projects/joumou/build.py) | [joumou.wamidix.com](https://joumou.wamidix.com) |
+| Dhahina | Chinese for middle-school students | | | ● | ● | [asr_gate.py](projects/dhahina/asr_gate.py) | [dhahina.wamidix.com](https://dhahina.wamidix.com) |
+| Maqdour | Deal alerts | | ● | | | [http-guard.ts](projects/maqdour/http-guard.ts) | [maqdour.wamidix.com](https://maqdour.wamidix.com) |
+| eDeels | Online marketplace | | ● | | | [edge-middleware.ts](projects/edeels/edge-middleware.ts) | |
+
+## Case studies
+
+Each case: **problem → what was built → the code that proves it.**
 
 <details open>
 <summary><b>Integrity · FlexiPact & data governance</b> — fake audit values replaced with real ones</summary>
@@ -19,7 +61,7 @@ Each case below: **problem → what was built → the code that proves it.** Exc
 
 - **Problem:** count real users and paid plans without collecting names, emails or phones.
 - **Built:** passkey (WebAuthn) accounts, hashed sessions, per-network limits, no IP stored.
-- **Proof:** [passkey-accounts.js](projects/mohkam/passkey-accounts.js) · [calc.test.js](projects/mohkam/calc.test.js) · [live](https://muhkam.wamidix.com)
+- **Proof:** [passkey-accounts.js](projects/mohkam/passkey-accounts.js) · [calc.test.js](projects/mohkam/calc.test.js)
 </details>
 
 <details>
@@ -42,13 +84,13 @@ Each case below: **problem → what was built → the code that proves it.** Exc
 <summary><b>Delivery · Joumou</b> — ship only what each office uses</summary>
 
 - **Built:** one-command build; add-on code stays on the server.
-- **Proof:** [build.py](projects/joumou/build.py) · [live](https://joumou.wamidix.com)
+- **Proof:** [build.py](projects/joumou/build.py)
 </details>
 
----
+## Patent pending (no code)
 
-<div dir="rtl">
+FBQi · AppoSlot · GEASRAC · Executive AI agent · Exhausted-alternatives certificate · Adhud · Sekka Wahda → [PROTECTED.md](PROTECTED.md)
 
-**أبني بالذكاء الاصطناعي:** أحدد المشكلة والقواعد والاختبارات، ووكلاء البرمجة يكتبون الكود، وأنا أراجع وأختبر وأنشر. لا أدّعي إتقان لغة برمجة. الأنظمة التي عليها طلبات براءة موصوفة بلا كود.
+## Method
 
-</div>
+[How I build](HOW-I-BUILD.md) · [Security program](SECURITY-PROGRAM.md) · [wamidix.com](https://wamidix.com)

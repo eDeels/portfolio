@@ -1,6 +1,6 @@
 # How I build
 
-I am not a hand-coding programmer and do not claim mastery of a programming language. I build with **AI-augmented development** ("vibe coding"): I own the problem, the requirements, the architecture decisions, the rules and the acceptance tests; AI coding agents (Claude Code, Lovable) write most of the code under those rules, and I review, test and ship it.
+I build with **AI-augmented development** ("vibe coding"): I own the problem, the requirements, the architecture decisions, the rules and the acceptance tests; AI coding agents (Claude Code, Lovable) write most of the code under those rules, and I review, test and ship it.
 
 What that looks like in practice:
 
