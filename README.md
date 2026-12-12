@@ -1,39 +1,54 @@
-# WAMiDiX Portfolio · معرض أعمال
+<h1 align="center">WAMiDiX</h1>
+<p align="center"><b>Governed · Secure · Shipped</b><br>AI-augmented builder of digital products for government and semi-government needs</p>
+<p align="center"><a href="https://wamidix.com">wamidix.com</a> · <a href="HOW-I-BUILD.md">Method</a> · <a href="SECURITY-PROGRAM.md">Security</a> · <a href="PROTECTED.md">Patents</a></p>
 
-**Enterprise solutions architect · AI-augmented developer**
-Digital products for government and semi-government needs, from idea to production, with governance and security built in.
+---
+
+Each case below: **problem → what was built → the code that proves it.** Excerpts are read-only, secret-free, and taken from private repositories.
+
+<details open>
+<summary><b>Integrity · FlexiPact & data governance</b> — fake audit values replaced with real ones</summary>
+
+- **Problem:** the UI promised a "tamper-proof log", but the hash was random and the "signature" was a constant.
+- **Built:** a hash chain that detects edits, deletions and reordering, plus real SHA-256 fingerprints and CSPRNG serials.
+- **Proof:** [audit-hash.ts](projects/flexipact/audit-hash.ts) · [integrity.ts](projects/data-governance/integrity.ts)
+</details>
+
+<details>
+<summary><b>Identity · Mohkam</b> — accounts with no personal data</summary>
+
+- **Problem:** count real users and paid plans without collecting names, emails or phones.
+- **Built:** passkey (WebAuthn) accounts, hashed sessions, per-network limits, no IP stored.
+- **Proof:** [passkey-accounts.js](projects/mohkam/passkey-accounts.js) · [calc.test.js](projects/mohkam/calc.test.js) · [live](https://muhkam.wamidix.com)
+</details>
+
+<details>
+<summary><b>Edge security · eDeels & Maqdour</b> — fail-closed by default</summary>
+
+- **Problem:** pre-launch sites must never open by mistake; write APIs must reject cross-site and oversized requests.
+- **Built:** edge middleware with constant-time checks and strict headers; one API guard that limits body size while streaming.
+- **Proof:** [edge-middleware.ts](projects/edeels/edge-middleware.ts) · [http-guard.ts](projects/maqdour/http-guard.ts)
+</details>
+
+<details>
+<summary><b>AI operations · HADHiQ & Dhahina</b> — measured, checked AI</summary>
+
+- **Problem:** AI spend must be visible, and generated audio must be correct, tones included.
+- **Built:** rank-only cost dashboard; an offline recogniser that re-listens to every generated clip.
+- **Proof:** [ai-costs.server.ts](projects/hadhiq/ai-costs.server.ts) · [asr_gate.py](projects/dhahina/asr_gate.py)
+</details>
+
+<details>
+<summary><b>Delivery · Joumou</b> — ship only what each office uses</summary>
+
+- **Built:** one-command build; add-on code stays on the server.
+- **Proof:** [build.py](projects/joumou/build.py) · [live](https://joumou.wamidix.com)
+</details>
+
+---
 
 <div dir="rtl">
 
-**مهندس حلول مؤسسية · مطوّر معزَّز بالذكاء الاصطناعي.** منتجات رقمية من الفكرة إلى الإنتاج، بحوكمة وأمن مدمجين. أبني بالذكاء الاصطناعي ولا أدّعي إتقان لغة برمجة: أنا أحدد المشكلة والقواعد والاختبارات، والوكلاء يكتبون الكود، وأنا أراجع وأختبر وأنشر.
+**أبني بالذكاء الاصطناعي:** أحدد المشكلة والقواعد والاختبارات، ووكلاء البرمجة يكتبون الكود، وأنا أراجع وأختبر وأنشر. لا أدّعي إتقان لغة برمجة. الأنظمة التي عليها طلبات براءة موصوفة بلا كود.
 
 </div>
-
-> Code here is **read-only excerpts** from private repositories. No secrets. Patent-pending systems are described without code.
-
-## Government & governance
-
-| Project | What it does | Excerpt |
-|---|---|---|
-| Data-quality governance | Triages incoming records into audit paths and logs every step | [integrity.ts](projects/data-governance) |
-| FlexiPact | Measures real workload across office, field and hybrid work | [audit-hash.ts](projects/flexipact) |
-| HADHiQ | Adaptive learning tied to the approved curriculum | [ai-costs.server.ts](projects/hadhiq) |
-| Governed AI agent team | 9 agents, permission rules, tool isolation, independent security review | [HOW-I-BUILD](HOW-I-BUILD.md) |
-
-## Live products
-
-| Product | What it does | Excerpt | Live |
-|---|---|---|---|
-| Mohkam | Construction & finishing estimator | [passkeys, tests](projects/mohkam) | [muhkam.wamidix.com](https://muhkam.wamidix.com) |
-| Joumou | Real-estate office operations | [build](projects/joumou) | [joumou.wamidix.com](https://joumou.wamidix.com) |
-| Dhahina | Chinese for middle-school students | [audio gate](projects/dhahina) | [dhahina.wamidix.com](https://dhahina.wamidix.com) |
-| Maqdour | Deal alerts | [API guard](projects/maqdour) | [maqdour.wamidix.com](https://maqdour.wamidix.com) |
-| eDeels | Online marketplace | [edge middleware](projects/edeels) | — |
-
-## Patent pending (no code)
-
-FBQi · AppoSlot · GEASRAC · Executive AI agent · Exhausted-alternatives certificate · Adhud · Sekka Wahda → [PROTECTED.md](PROTECTED.md)
-
-## Method
-
-[How I build](HOW-I-BUILD.md) · [Security program](SECURITY-PROGRAM.md) · [wamidix.com](https://wamidix.com)
