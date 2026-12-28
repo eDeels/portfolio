@@ -35,14 +35,16 @@ flowchart LR
 
 | Project | What it does | Governance | Security | Offline | AI ops | Excerpt | Live |
 |---|---|:-:|:-:|:-:|:-:|---|---|
-| Data-quality governance | Triages incoming records into audit paths and logs every step | ● | ● | | | [integrity.ts](projects/data-governance/integrity.ts) | |
+| Data-quality governance | Triages incoming records into audit paths and logs every step | ● | ● | | | [integrity.ts](projects/data-governance/integrity.ts) | [page](https://wamidix.com/projects/dataq/) |
 | FlexiPact | Measures real workload across office, field and hybrid work | ● | ● | | | [audit-hash.ts](projects/flexipact/audit-hash.ts) | |
 | HADHiQ | Adaptive learning tied to the approved curriculum | ● | | | ● | [ai-costs.server.ts](projects/hadhiq/ai-costs.server.ts) | |
-| Mohkam | Construction & finishing estimator | | ● | ● | | [passkey-accounts.js](projects/mohkam/passkey-accounts.js) | [muhkam.wamidix.com](https://muhkam.wamidix.com) |
-| Joumou | Real-estate office operations | | ● | ● | | [build.py](projects/joumou/build.py) | [joumou.wamidix.com](https://joumou.wamidix.com) |
-| Dhahina | Chinese for middle-school students | | | ● | ● | [asr_gate.py](projects/dhahina/asr_gate.py) | [dhahina.wamidix.com](https://dhahina.wamidix.com) |
-| Maqdour | Deal alerts | | ● | | | [http-guard.ts](projects/maqdour/http-guard.ts) | [maqdour.wamidix.com](https://maqdour.wamidix.com) |
+| Mohkam | Construction & finishing estimator | | ● | ● | | [passkey-accounts.js](projects/mohkam/passkey-accounts.js) | [muhkam.wamidix.com](https://muhkam.wamidix.com) · [page](https://wamidix.com/projects/mohkam/) |
+| Joumou | Real-estate office operations | | ● | ● | | [build.py](projects/joumou/build.py) | [joumou.wamidix.com](https://joumou.wamidix.com) · [page](https://wamidix.com/projects/joumou/) |
+| Dhahina | Chinese for middle-school students | | | ● | ● | [asr_gate.py](projects/dhahina/asr_gate.py) | [dhahina.wamidix.com](https://dhahina.wamidix.com) · [page](https://wamidix.com/projects/dhahina/) |
+| Maqdour | Deal alerts | | ● | | | [http-guard.ts](projects/maqdour/http-guard.ts) | [maqdour.wamidix.com](https://maqdour.wamidix.com) · [page](https://wamidix.com/projects/maqdour/) |
 | eDeels | Online marketplace | | ● | | | [edge-middleware.ts](projects/edeels/edge-middleware.ts) | |
+
+All project pages: [wamidix.com/projects](https://wamidix.com/#projects)
 
 ## Case studies
 
